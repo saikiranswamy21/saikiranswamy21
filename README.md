@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi 👋, I'm Sai Kiran Swamy
 
-<!--
-**saikiranswamy21/saikiranswamy21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## AI & Data Science Engineer
 
-Here are some ideas to get you started:
+💻 Python Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Backend Developer (FastAPI)
+
+🤖 Machine Learning Enthusiast
+
+🔍 Passionate about Debugging & Problem Solving
+
+## Skills
+
+- Python
+- SQL
+- FastAPI
+- Flask
+- Streamlit
+- Machine Learning
+- HTML
+- CSS
+- JavaScript
+
+## Current Focus
+
+- Backend Development
+- AI Projects
+- Open Source
+- Software Engineering
+
+📫 Email: saikiran01288@gmail.com
